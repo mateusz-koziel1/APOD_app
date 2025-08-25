@@ -29,6 +29,6 @@ def get_title_desc(response=RESPONSE_JSON):
     if IS_API:
         return response["title"], response["explanation"]
     else:
-        message = """There is no api.txt file in your directory. Please create it and paste the NASA's APOD
+        message = """There is no api.txt file in your directory. Please create it and paste the NASA's 
         API key. Your API should be in the first line of the file."""
         return "No API file", message
